@@ -1,0 +1,20 @@
+{
+  "name": "keywordx",
+  "package": "keywordx",
+  "version": "1.0.0",
+  "title": "مكتبة keywordx للغة APL",
+  "description": "مكتبة keywordx للغة APL. كلمات عربية للغة APL تلف حزمة keywordx.",
+  "entry": "keywordx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "keywordx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "keywordx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-keywordx"
+}
