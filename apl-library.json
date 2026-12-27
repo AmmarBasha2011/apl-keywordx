@@ -1,20 +1,21 @@
 {
- "name": "keywordx",
- "package": "keywordx",
- "version": "1.0.0",
- "title": "مكتبة keywordx للغة APL",
- "description": "استخراج الكلمات المفتاحية ومطابقتها بأسماء عربية: التقطيع وتقييم التطابق.",
- "entry": "keywordx_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "keywordx"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "keywordx"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-keywordx"
+  "name": "keywordx",
+  "package": "keywordx",
+  "version": "1.0.0",
+  "title": "مكتبة keywordx للغة APL",
+  "description": "استخراج الكلمات المفتاحية ومطابقتها بأسماء عربية: التقطيع وتقييم التطابق. scikit-learn (~8 MB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "keywordx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "keywordx",
+    "scikit-learn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "keywordx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-keywordx"
 }
